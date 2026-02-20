@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Urdu Bazaar Online</title>
+    <link rel="stylesheet" href="Inclass assignment3.css">
+    <style>
+      /* TASK 1: The Global Reset is missing something crucial. 
+   Add the property that includes padding and borders in the element's total width and height. */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        /* ADD BOX SIZING HERE */
+      }
+
+      body {
+        font-family: sans-serif;
+        background-color: #f4f1ea;
+      }
+      .navbar {
+        background: #2c3e50;
+        color: white;
+        padding: 15px;
+        display: flex;
+        justify-content: space-between;
+      }
+      .navbar a {
+        color: #f1c40f;
+        text-decoration: none;
+      }
+
+      /* TASK 2: Use Google Fonts or @font-face to make this heading look like a classic book title */
+      .fancy-heading {
+        font-size: 3rem;
+        color: #8e44ad;
+        margin-bottom: 20px;
+      }
+
+      /* The Bug: This container is 100vw, but with 50px padding, it becomes 100vw + 100px. 
+   If Task 1 is done correctly, this bug will disappear automatically! */
+      .book-container {
+        width: 100%;
+        padding: 20px;
+        background: white;
+      }
+
+      /* TASK 3: Apply CSS Multiple Columns here */
+      .long-text {
+        font-size: 1rem;
+        line-height: 1.8;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <h2>Urdu Bazaar</h2>
+      <a href="book-details.html">Read a Book</a>
+    </nav>
+
+    <main class="book-container">
+      <h1 class="fancy-heading">The History of Lahore</h1>
+
+      <div class="long-text">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+        veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+        commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+        velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
+        occaecat cupidatat non proident, sunt in culpa qui officia deserunt
+        mollit anim id est laborum. (Imagine this is 500 words long).
+      </div>
+    </main>
+   <div class="Urdu-bazaar">
+        <div class="shop1">
+          <img src="bazaarpictures/oldbook.jpg" alt="oldbook" />
+          <h3 style="font-size: 30px;">Details</h3>
+          <p>
+            Urdu Bazaar is one of the oldest book markets in the subcontinent.
+            With the origins of the market rooted in the Mughal Era, it is often
+            quoted by historians that the language Urdu got its name from the
+            bazaar as well. ‘Urdu’ comes from the Turkish word Ordu meaning
+            ‘army’, and ‘Bazaar’ is a Persian word meaning ‘market’.
+          </p>
+        </div>
+        <div class="shop1">
+          <img src="bazaarpictures/fadingpic.jpg" alt="fadingpic" />
+          <h3 style="font-size: 2rem">Details</h3>
+          <p>
+            Urdu Bazaar is one of the oldest book markets in the subcontinent.
+            With the origins of the market rooted in the Mughal Era, it is often
+            quoted by historians that the language Urdu got its name from the
+            bazaar as well
+          </p>
+        </div>
+        <div class="shop1">
+          <img
+            id="postcards"
+            src="bazaarpictures/postcards.jpg"
+            alt="postcards"
+          />
+          <h3 style="font-size: 2rem">Details</h3>
+          <p>
+            Urdu Bazaar is one of the oldest book markets in the subcontinent.
+            With the origins of the market rooted in the Mughal Era, it is often
+            quoted by historians that the language Urdu got its name from the
+            bazaar as well
+          </p>
+        </div>
+        <div class="shop1">
+          <img id="stockimg" src="bazaarpictures/stockimg.jpg" alt="stockimg" />
+          <h3 style="font-size: 2rem">Details</h3>
+          <p>
+            Urdu Bazaar is one of the oldest book markets in the subcontinent.
+            With the origins of the market rooted in the Mughal Era, it is often
+            quoted by historians that the language Urdu got its name from the
+            bazaar as well
+          </p>
+        </div>
+      </div>
+</body>
+</html>

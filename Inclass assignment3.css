@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.bazaar {
+  background-color: azure;
+}
+.Urdu-bazaar {
+  background-color: rgb(217, 247, 247);
+  display: flex;
+  /* justify-content: space-evenly; */
+  /* gap: 2rem; */
+  flex-wrap: wrap;
+}
+.shop1 {
+  width: 25%;
+  padding: 20px;
+}
+#postcards {
+  /* height: 50%; */
+  width: 100%;
+}
+#stockimg {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .Urdu-bazaar {
+    flex-direction: column;
+  }
+  .shop1 {
+  width: 50%;
+  border: 1px solid black;
+  background-color: blueviolet;
+  padding: 20px;
+}
+}
